@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+*.whl
+.Python
+
+# Virtual environments
+.venv/
+venv/
+.venvAnomalyDINO/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Data (download separately)
+data/
+
+# Results and outputs
+results_*/
+*_report.txt
+*_diagnosis.csv
+*_diagnosis.txt
+ablation_summary.csv
+comparison.csv
+comparison_report.txt
+per_category_diagnosis*.csv
+per_category_diagnosis*.txt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Misc
+*.log
+*.tmp
